@@ -1,0 +1,214 @@
+/*
+ * Woody's Mobile Detailing website styles
+ * Colors and layout reflect the brand's navy and silver aesthetic.
+ */
+
+/* CSS Variables for easy theming */
+:root {
+  --primary-color: #0f2940;
+  --secondary-color: #1c3c5a;
+  --accent-color: #007acc;
+  --highlight-color: #1e90ff;
+  --text-light: #e0e8f0;
+  --footer-background: #061e2f;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: var(--text-light);
+  background-color: var(--primary-color);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Header and navigation */
+header {
+  background-color: var(--primary-color);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+}
+
+.navbar .logo {
+  height: 50px;
+}
+
+.navbar nav a {
+  margin-left: 1.5rem;
+  color: var(--text-light);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.navbar nav a:hover {
+  color: var(--highlight-color);
+}
+
+/* Hero section */
+/* Hero section uses a pure gradient background instead of an image */
+.hero {
+  position: relative;
+  /* two layered gradients: one transparent overlay and one diagonal gradient */
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), linear-gradient(135deg, #071a2f, #123d63);
+  background-size: cover;
+  background-position: center;
+  height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0 2rem;
+}
+
+.hero-content {
+  max-width: 800px;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  background-color: var(--accent-color);
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: 600;
+  transition: background-color 0.2s ease;
+}
+
+.btn:hover {
+  background-color: #005f99;
+}
+
+/* Generic section styling */
+section {
+  padding: 4rem 2rem;
+}
+
+.about,
+.services,
+.special,
+.contact {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.about h2,
+.services h2,
+.special h2,
+.contact h2 {
+  text-align: center;
+  margin-bottom: 1rem;
+  font-size: 2rem;
+}
+
+.about p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  margin-top: 1rem;
+}
+
+/* Services grid */
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.service {
+  background-color: var(--secondary-color);
+  padding: 1.5rem;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.service h3 {
+  margin: 0.5rem 0;
+  font-size: 1.4rem;
+  color: var(--highlight-color);
+}
+
+.service p.price {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #f0f5fa;
+  margin-top: 0.5rem;
+}
+
+/* Special offer */
+.special {
+  background-color: var(--secondary-color);
+  text-align: center;
+  border-radius: 8px;
+}
+
+.special p {
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+}
+
+/* Contact section */
+.contact {
+  text-align: center;
+}
+
+.contact .phone a,
+.contact a {
+  color: var(--highlight-color);
+  text-decoration: none;
+}
+
+.contact .phone a:hover,
+.contact a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+footer {
+  background-color: var(--footer-background);
+  text-align: center;
+  padding: 1rem 0;
+  font-size: 0.9rem;
+  color: #9fb1c4;
+}
+
+/* Responsive tweaks */
+@media (max-width: 600px) {
+  .hero {
+    height: 60vh;
+  }
+  .hero h1 {
+    font-size: 2rem;
+  }
+  .hero p {
+    font-size: 1rem;
+  }
+}
